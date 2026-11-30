@@ -27,7 +27,7 @@ var GAS_URLS = {
   // Apps Script project titled "Member" — contains the Warranty API /
   // QR-scanner backend: pushUrl, popUrl, lookupCarId, getMemberCars,
   // getBrands, getTires, saveWarrantyNumber, updateCarMileage
-  warrantyApi: "https://script.google.com/macros/s/AKfycbyqJk_5IDFuFWQOL1yzOK0PxB8fL20BW56nRB2g4Dh0V325232jI4s0KFhQ8TrzYc_f/exec",
+  warrantyApi: "https://script.google.com/macros/s/AKfycbzWp5N9QJskdovJosqYi119VbOJJ3pbQoLsAS-GY1iEZ5yB5p6IdiCLtOSJjYp9tdYb/exec",
 
   // Apps Script project titled "Member_Scanner" — contains the Member
   // Portal API backend: checkLineUser, saveMember, updateMember, addCar,
