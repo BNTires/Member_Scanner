@@ -32,5 +32,5 @@ var GAS_URLS = {
   // Apps Script project titled "Member_Scanner" — contains the Member
   // Portal API backend: checkLineUser, saveMember, updateMember, addCar,
   // deleteCar, updateCarInfo, getMemberByQR, getCarData (→ getCarBrandsData)
-  memberPortalApi: "https://script.google.com/macros/s/AKfycbxRHYUbfhkdsgJCwHa3zS9OCOenas6OHZss7uzaCXRVQ_MH_VfxRXr_F7uJYj99A4Tdhg/exec"
+  memberPortalApi: "https://script.google.com/macros/s/AKfycbyUYLPHG3xqPINq69W33CWbaJ7bVtuwbKy2BPYf-gtKQnnLBKNB7J7D0_QmGDMJnzYkTw/exec"
 };
